@@ -14,6 +14,7 @@ PHP, JavaScript, CSS, HTML
 | [inventory-stock-management](https://github.com/Adiltec/inventory-stock-management) | Inventory and stock management: products, purchases, sales, barcodes, low-stock alerts and reports (Laravel, MySQL) |
 | [fullstack-ecommerce-platform](https://github.com/Adiltec/fullstack-ecommerce-platform) | Online shop with React and a Laravel API: catalogue, cart, checkout, orders, test payments, admin |
 | [project-task-management-system](https://github.com/Adiltec/project-task-management-system) | Project and task manager with React and Laravel: Kanban board, deadlines, comments, notifications, reports |
+| [appointment-booking-system](https://github.com/Adiltec/appointment-booking-system) | Appointment booking with Laravel: services, staff hours, free time slots, rescheduling, emails and history |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
