@@ -18,6 +18,7 @@ PHP, JavaScript, CSS, HTML
 | [wordpress-business-website](https://github.com/Adiltec/wordpress-business-website) | Custom WordPress business theme: services, contact form, blog, SEO tags and fast pages, without plugins |
 | [customer-relationship-management](https://github.com/Adiltec/customer-relationship-management) | CRM with Laravel: customers, lead pipeline, follow-ups, notes, permissions and sales reports |
 | [hr-employee-management-system](https://github.com/Adiltec/hr-employee-management-system) | HR system with Laravel: employees, attendance, leave approval, payroll with EPF/ETF, payslips and reports |
+| [online-learning-management-system](https://github.com/Adiltec/online-learning-management-system) | Learning platform with Laravel: courses, lessons, enrolment, progress, quizzes and PDF certificates |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
