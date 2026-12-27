@@ -17,6 +17,7 @@ PHP, JavaScript, CSS, HTML
 | [appointment-booking-system](https://github.com/Adiltec/appointment-booking-system) | Appointment booking with Laravel: services, staff hours, free time slots, rescheduling, emails and history |
 | [wordpress-business-website](https://github.com/Adiltec/wordpress-business-website) | Custom WordPress business theme: services, contact form, blog, SEO tags and fast pages, without plugins |
 | [customer-relationship-management](https://github.com/Adiltec/customer-relationship-management) | CRM with Laravel: customers, lead pipeline, follow-ups, notes, permissions and sales reports |
+| [hr-employee-management-system](https://github.com/Adiltec/hr-employee-management-system) | HR system with Laravel: employees, attendance, leave approval, payroll with EPF/ETF, payslips and reports |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
