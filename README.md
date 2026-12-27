@@ -15,6 +15,7 @@ PHP, JavaScript, CSS, HTML
 | [fullstack-ecommerce-platform](https://github.com/Adiltec/fullstack-ecommerce-platform) | Online shop with React and a Laravel API: catalogue, cart, checkout, orders, test payments, admin |
 | [project-task-management-system](https://github.com/Adiltec/project-task-management-system) | Project and task manager with React and Laravel: Kanban board, deadlines, comments, notifications, reports |
 | [appointment-booking-system](https://github.com/Adiltec/appointment-booking-system) | Appointment booking with Laravel: services, staff hours, free time slots, rescheduling, emails and history |
+| [wordpress-business-website](https://github.com/Adiltec/wordpress-business-website) | Custom WordPress business theme: services, contact form, blog, SEO tags and fast pages, without plugins |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
