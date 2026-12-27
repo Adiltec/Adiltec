@@ -4,7 +4,7 @@
 
 ## Languages in my repositories
 
-PHP, HTML, CSS
+PHP, JavaScript, CSS, HTML
 
 ## Projects
 
@@ -12,6 +12,8 @@ PHP, HTML, CSS
 | --- | --- |
 | [ledgerpro-loan-credit-management](https://github.com/Adiltec/ledgerpro-loan-credit-management) | Loan and credit management: customers, installments, payments, overdue tracking and reports (Laravel, MySQL) |
 | [inventory-stock-management](https://github.com/Adiltec/inventory-stock-management) | Inventory and stock management: products, purchases, sales, barcodes, low-stock alerts and reports (Laravel, MySQL) |
+| [fullstack-ecommerce-platform](https://github.com/Adiltec/fullstack-ecommerce-platform) | Online shop with React and a Laravel API: catalogue, cart, checkout, orders, test payments, admin |
+| [project-task-management-system](https://github.com/Adiltec/project-task-management-system) | Project and task manager with React and Laravel: Kanban board, deadlines, comments, notifications, reports |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
