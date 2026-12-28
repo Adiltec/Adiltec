@@ -4,7 +4,7 @@
 
 ## Languages in my repositories
 
-PHP, JavaScript, TypeScript, CSS, HTML
+PHP, JavaScript, CSS, TypeScript, HTML
 
 ## Projects
 
@@ -21,6 +21,7 @@ PHP, JavaScript, TypeScript, CSS, HTML
 | [online-learning-management-system](https://github.com/Adiltec/online-learning-management-system) | Learning platform with Laravel: courses, lessons, enrolment, progress, quizzes and PDF certificates |
 | [it-helpdesk-ticketing-system](https://github.com/Adiltec/it-helpdesk-ticketing-system) | IT helpdesk with Laravel: tickets, time limits, internal notes, attachments, history and reports |
 | [rest-api-node-express](https://github.com/Adiltec/rest-api-node-express) | REST API with Node.js, Express, TypeScript and MySQL: JWT login, roles, validation and tests |
+| [realtime-chat-app](https://github.com/Adiltec/realtime-chat-app) | Realtime chat with React, Node.js and WebSockets: rooms, history, typing and online status |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
