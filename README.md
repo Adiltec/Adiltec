@@ -30,6 +30,6 @@ PHP, JavaScript, TypeScript, Python, Java, CSS, HTML
 | [construction-boq-estimator](https://github.com/Adiltec/construction-boq-estimator) | Construction bill of quantities estimator with React and Laravel |
 | [library-management-api](https://github.com/Adiltec/library-management-api) | Library API with Java and Spring Boot: books, loans, renewals and late fees |
 | [analytics-dashboard](https://github.com/Adiltec/analytics-dashboard) | Sales dashboard with React, TypeScript and Python FastAPI: CSV import, charts and filters |
-| [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
+| [adiltec.github.io](https://github.com/Adiltec/adiltec.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
