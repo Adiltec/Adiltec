@@ -4,7 +4,7 @@
 
 ## Languages in my repositories
 
-PHP, JavaScript, Python, TypeScript, CSS, HTML
+PHP, JavaScript, TypeScript, Python, CSS, HTML
 
 ## Projects
 
@@ -26,6 +26,7 @@ PHP, JavaScript, Python, TypeScript, CSS, HTML
 | [blog-api](https://github.com/Adiltec/blog-api) | Blog API with Python and Django REST Framework: posts, comments, roles and search |
 | [job-portal](https://github.com/Adiltec/job-portal) | Job portal with React and a Laravel API: job posts, applications and private CV files |
 | [url-shortener](https://github.com/Adiltec/url-shortener) | URL shortener with Node.js and Redis: short links, click counts and expiry |
+| [restaurant-ordering-system](https://github.com/Adiltec/restaurant-ordering-system) | Restaurant ordering with React, Express and PostgreSQL: menu, kitchen board and sales report |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
