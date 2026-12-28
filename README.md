@@ -4,7 +4,7 @@
 
 ## Languages in my repositories
 
-PHP, JavaScript, CSS, TypeScript, HTML
+PHP, JavaScript, TypeScript, CSS, Python, HTML
 
 ## Projects
 
@@ -22,6 +22,7 @@ PHP, JavaScript, CSS, TypeScript, HTML
 | [it-helpdesk-ticketing-system](https://github.com/Adiltec/it-helpdesk-ticketing-system) | IT helpdesk with Laravel: tickets, time limits, internal notes, attachments, history and reports |
 | [rest-api-node-express](https://github.com/Adiltec/rest-api-node-express) | REST API with Node.js, Express, TypeScript and MySQL: JWT login, roles, validation and tests |
 | [realtime-chat-app](https://github.com/Adiltec/realtime-chat-app) | Realtime chat with React, Node.js and WebSockets: rooms, history, typing and online status |
+| [expense-tracker](https://github.com/Adiltec/expense-tracker) | Expense tracker with React, TypeScript and Python FastAPI: budgets, summaries and CSV download |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
