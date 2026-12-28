@@ -19,6 +19,7 @@ PHP, JavaScript, CSS, HTML
 | [customer-relationship-management](https://github.com/Adiltec/customer-relationship-management) | CRM with Laravel: customers, lead pipeline, follow-ups, notes, permissions and sales reports |
 | [hr-employee-management-system](https://github.com/Adiltec/hr-employee-management-system) | HR system with Laravel: employees, attendance, leave approval, payroll with EPF/ETF, payslips and reports |
 | [online-learning-management-system](https://github.com/Adiltec/online-learning-management-system) | Learning platform with Laravel: courses, lessons, enrolment, progress, quizzes and PDF certificates |
+| [it-helpdesk-ticketing-system](https://github.com/Adiltec/it-helpdesk-ticketing-system) | IT helpdesk with Laravel: tickets, time limits, internal notes, attachments, history and reports |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
