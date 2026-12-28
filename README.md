@@ -25,6 +25,7 @@ PHP, JavaScript, Python, TypeScript, CSS, HTML
 | [expense-tracker](https://github.com/Adiltec/expense-tracker) | Expense tracker with React, TypeScript and Python FastAPI: budgets, summaries and CSV download |
 | [blog-api](https://github.com/Adiltec/blog-api) | Blog API with Python and Django REST Framework: posts, comments, roles and search |
 | [job-portal](https://github.com/Adiltec/job-portal) | Job portal with React and a Laravel API: job posts, applications and private CV files |
+| [url-shortener](https://github.com/Adiltec/url-shortener) | URL shortener with Node.js and Redis: short links, click counts and expiry |
 | [Jalaldeen-Mohamed-Adil.github.io](https://github.com/Adiltec/Jalaldeen-Mohamed-Adil.github.io) | Personal website |
 
 Each project README explains how the code works, how to run it, and what it does not do yet.
